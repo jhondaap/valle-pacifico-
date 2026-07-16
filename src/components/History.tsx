@@ -2,6 +2,7 @@ import { motion } from 'motion/react';
 import { Compass, Leaf, Shield, Award } from 'lucide-react';
 import { Language } from '../types';
 import { TRANSLATIONS } from '../data';
+import chefHistoryImg from '../assets/images/chef_history_valle_1784226550418.jpg';
 
 interface HistoryProps {
   language: Language;
@@ -36,7 +37,7 @@ export default function History({ language }: HistoryProps) {
             {/* Primary Frame */}
             <div className="relative border border-white/10 rounded-2xl p-3 glass shadow-2xl overflow-hidden group">
               <img
-                src="/images/chef_history_valle_1784226550418.jpg"
+                src={chefHistoryImg}
                 alt="Hierbas de azotea y Viche en Valle Pacífico"
                 referrerPolicy="no-referrer"
                 className="w-full h-[460px] object-cover rounded-xl shadow-inner transition-transform duration-700 group-hover:scale-[1.03]"

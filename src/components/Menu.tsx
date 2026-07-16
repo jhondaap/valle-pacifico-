@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { Search, Flame, Sparkles, RefreshCw, Compass } from 'lucide-react';
 import { Language, MenuCategory, MenuItem } from '../types';
 import { MENU_ITEMS, TRANSLATIONS } from '../data';
+import atolladoImg from '../assets/images/atollado_mariscos_1784226571754.jpg';
 
 interface MenuProps {
   language: Language;
@@ -88,7 +89,7 @@ export default function Menu({ language }: MenuProps) {
               <div className="relative h-64 sm:h-80 rounded-xl overflow-hidden mb-6 shadow-inner group">
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent z-10" />
                 <img
-                  src="/images/atollado_mariscos_1784226571754.jpg"
+                  src={atolladoImg}
                   alt="Plato Insignia de Valle Pacífico"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

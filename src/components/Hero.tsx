@@ -2,6 +2,7 @@ import { motion } from 'motion/react';
 import { Compass, BookOpen, ArrowDown, Sparkles } from 'lucide-react';
 import { Language } from '../types';
 import { TRANSLATIONS } from '../data';
+import heroImg from '../assets/images/hero_valle_pacifico_1784226538805.jpg';
 
 interface HeroProps {
   language: Language;
@@ -38,7 +39,7 @@ export default function Hero({ language }: HeroProps) {
         transition={{ duration: 2.2, ease: "easeOut" }}
         className="absolute inset-0 w-full h-full bg-cover bg-center select-none"
         style={{ 
-          backgroundImage: `url('/images/hero_valle_pacifico_1784226538805.jpg')`,
+          backgroundImage: `url(${heroImg})`,
         }}
       />
 
