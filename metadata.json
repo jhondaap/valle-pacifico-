@@ -1,0 +1,6 @@
+{
+  "name": "Valle Pacífico",
+  "description": "Sitio web oficial y plataforma de experiencias gastronómicas y culturales de Valle Pacífico en San Antonio, Cali. Salvaguarda de tradiciones, saberes ancestrales y el viche del Pacífico colombiano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

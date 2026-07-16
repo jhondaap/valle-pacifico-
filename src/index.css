@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Color Principal (60% - El Mar y la Azotea): #123C3D */
+  --color-pacifico-teal: #123C3D;
+  --color-pacifico-teal-light: #1D5B5D;
+  --color-pacifico-teal-dark: #0A2526;
+
+  /* Color Secundario (30% - El Fogón de Barro): #D97430 */
+  --color-pacifico-terracotta: #D97430;
+  --color-pacifico-terracotta-light: #EB8A48;
+  --color-pacifico-terracotta-dark: #B5581D;
+
+  /* Color de Acento (10% - El Viche y la Playa): #ECC19C */
+  --color-pacifico-arena: #ECC19C;
+  --color-pacifico-arena-light: #F4D8BF;
+  --color-pacifico-arena-dark: #DDAA7E;
+  
+  --color-pacifico-cream: #FDFBF7;
+}
+
+/* Custom global styles for smooth transitions and scroll-behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #123C3D;
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-dark {
+  background: rgba(10, 37, 38, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.text-shadow-elegant {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
