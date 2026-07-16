@@ -120,7 +120,7 @@ export default function Footer({ language }: FooterProps) {
             
             <div className="flex items-center gap-3.5 mb-6">
               <a 
-                href="https://instagram.com" 
+                href="https://www.instagram.com/restaurantevallepacifico/" 
                 target="_blank" 
                 rel="noreferrer" 
                 className="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center hover:bg-pacifico-terracotta hover:text-white transition-all border border-white/10"
@@ -129,7 +129,7 @@ export default function Footer({ language }: FooterProps) {
                 <Instagram className="w-4.5 h-4.5" />
               </a>
               <a 
-                href="https://facebook.com" 
+                href="https://www.facebook.com/Restaurantevallepacifico/?locale=es_LA" 
                 target="_blank" 
                 rel="noreferrer" 
                 className="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center hover:bg-pacifico-terracotta hover:text-white transition-all border border-white/10"
