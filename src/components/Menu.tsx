@@ -88,7 +88,7 @@ export default function Menu({ language }: MenuProps) {
               <div className="relative h-64 sm:h-80 rounded-xl overflow-hidden mb-6 shadow-inner group">
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent z-10" />
                 <img
-                  src="/src/assets/images/atollado_mariscos_1784226571754.jpg"
+                  src="/images/atollado_mariscos_1784226571754.jpg"
                   alt="Plato Insignia de Valle Pacífico"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

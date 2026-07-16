@@ -131,7 +131,7 @@ export const EXPERIENCES: Experience[] = [
     durationEn: '1.5 Hours',
     price: 65000,
     priceUSD: 18,
-    image: '/src/assets/images/viche_experience_1784226561358.jpg',
+    image: '/images/viche_experience_1784226561358.jpg',
     highlights: [
       'Degustación de 4 variedades: Viche Puro, Tomaseca, Arrechón y Curao.',
       'Acompañamiento por una maestra vichería certificada.',
@@ -157,7 +157,7 @@ export const EXPERIENCES: Experience[] = [
     durationEn: '2.5 Hours',
     price: 85000,
     priceUSD: 24,
-    image: '/src/assets/images/chef_history_valle_1784226550418.jpg',
+    image: '/images/chef_history_valle_1784226550418.jpg',
     highlights: [
       'Cosecha y reconocimiento de hierbas de azotea en nuestra casa colonial.',
       'Preparación en vivo de un sofrito "refrito" tradicional del Pacífico.',
